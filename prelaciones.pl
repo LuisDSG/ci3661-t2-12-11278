@@ -37,10 +37,25 @@ prela(ci3725, ci4721).
 
 % ------------------------------------------------- respuestas
 
-prelacion_total(?A, ?B)
+% prelacion_total(?A, ?B):
+% La materia A prela a la materia B.
+prelacion_total(A, B) :- prela(A, B).
+prelacion_total(A, B) :-
+prelacion_total(C, B), prela(A, C).
 
-cadena(?A, ?B, ?Camino) 
+% cadena(?A, ?B, ?Camino):
+% La materia A prela a la materia B, Camino muestra la lista de 
+% materias que hay que aprobar después de A para inscribir B.
+cadena(A, B, Camino) :- 
+    arco(A, B).
 
-no_miembro(+X, +Lista)
+cadena(A,B, [A|Resto]) :-
+    arco(A, C),
+    cadena(C, B, Resto)
 
-cadena_segura(+A, ?B, ?Camino)
+
+no_miembro(X, Lista) :-
+
+
+cadena_segura(A, B, Camino) :-
+
