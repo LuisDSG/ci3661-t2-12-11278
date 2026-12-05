@@ -53,12 +53,18 @@ cadena(A,B, [A|Resto]) :-
     arco(A, C),
     cadena(C, B, Resto)
 
+% no_miembro(+X, +Lista)
+% El atomo X no pertenece a Lista
 
 no_miembro(X, Lista) :- no_miembro_aux(X,Lista)
-
-no_miembro_aux(X, [S|R]) :- X \== S, no_miembro_aux(X, [R]).
 no_miembro_aux(_, []).
-
+no_miembro_aux(X, [S|R]) :- X \== S, no_miembro_aux(X, R).
 
 cadena_segura(A, B, Camino) :-
+    arco(A, B).
+
+cadena_segura(A, B, [A|Resto]) :-
+    no_miembro(B, [A|Resto]),
+    arco(A, C),
+    cadena_segura(C,B, Resto).
 
