@@ -54,7 +54,10 @@ cadena(A,B, [A|Resto]) :-
     cadena(C, B, Resto)
 
 
-no_miembro(X, Lista) :-
+no_miembro(X, Lista) :- no_miembro_aux(X,Lista)
+
+no_miembro_aux(X, [S|R]) :- X \== S, no_miembro_aux(X, [R]).
+no_miembro_aux(_, []).
 
 
 cadena_segura(A, B, Camino) :-
