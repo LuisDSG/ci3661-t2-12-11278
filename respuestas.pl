@@ -1,5 +1,6 @@
-Uso de asistentes de IA: Se usó DeepSeek y Qwen para hacer preguntas 
-%sobre el procedimiento necesario para los requerimientos pedidos.
+%Uso de asistentes de IA: Se usó DeepSeek y Qwen para hacer preguntas 
+%sobre el procedimiento necesario para los requerimientos pedidos y
+%corrección de bugs y errores.
 
 %1c)
 %   1) La salida no muestra nada, si se sigue escribiendo ";" sigue sin mostrar nada

@@ -1,8 +1,8 @@
 % =====================================================================
 %  CI-3661 — Tarea 2 (Prolog) — Septiembre–Diciembre 2026
 %  Problema 2: base de datos académica
-%  Nombre:
-%  Carnet:
+%  Nombre: Luis Daniel Silvera Guzmán
+%  Carnet: 12-11278
 % =====================================================================
 :- encoding(utf8).
 
@@ -57,3 +57,18 @@ requisitos(ci2525, [ma1111]).
 % puede_inscribir(?Estudiante, ?Materia)
 
 % companeros(?E1, ?E2)
+
+% ------------------------------------------------- respuestas
+
+%profesor_de(?Profesor, ?Estudiante)
+%Profesor dicta clase que cursa Estudiante
+profesor_de(Profesor, Estudiante) :-
+    dicta(Profesor, x), cursa(estudiante, x).
+
+%aprobado(?Estudiante, ?Materia)
+%Estudiante tiene nota en Materia, es mayor o igual a 50.
+aprobado(Estudiante, Materia) :-
+    nota(Estudiante, x, y), y >= 50.
+
+
+
