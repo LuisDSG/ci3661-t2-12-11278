@@ -9,3 +9,7 @@
 %   2) Entonces Prolog busca con las objetivos "prelacion_total(C, B), prela(A, C).",
 %     esto hace que el programa busque de manera recursiva todos los caminos que
 %      hay entre A y B, esto hace la búsqueda más lenta de haber más de una materia.  
+
+%2c) Responde una vez más y escribe un punto de manera automatica. Hay dos hechos
+%   que cumplen con la condición del predicado "aplazado", por lo que debe 
+%   responder dos veces. No se haya errores.

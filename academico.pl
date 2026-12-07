@@ -63,12 +63,15 @@ requisitos(ci2525, [ma1111]).
 %profesor_de(?Profesor, ?Estudiante)
 %Profesor dicta clase que cursa Estudiante
 profesor_de(Profesor, Estudiante) :-
-    dicta(Profesor, x), cursa(estudiante, x).
+    dicta(Profesor, X), cursa(Estudiante, X).
 
 %aprobado(?Estudiante, ?Materia)
 %Estudiante tiene nota en Materia, es mayor o igual a 50.
 aprobado(Estudiante, Materia) :-
-    nota(Estudiante, x, y), y >= 50.
+    nota(Estudiante, Materia, X), X >= 50.
 
-
+%aplazado(?Estudiante)
+%Estudiante tiene menos de 50 de nota en alguna materia.
+aplazado(Estudiante) :-
+    nota(Estudiante, _, Y), Y < 50.
 
