@@ -75,3 +75,7 @@ aprobado(Estudiante, Materia) :-
 aplazado(Estudiante) :-
     nota(Estudiante, _, Y), Y < 50.
 
+%companeros(?E1, ?E2)
+%E1 es o fue compañero de E2 en alguna materia.
+companeros(E1, E2) :-
+    E1 \== E2, cursa(E1, X), cursa(E2, X).

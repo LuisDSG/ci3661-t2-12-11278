@@ -13,3 +13,5 @@
 %2c) Responde una vez más y escribe un punto de manera automatica. Hay dos hechos
 %   que cumplen con la condición del predicado "aplazado", por lo que debe 
 %   responder dos veces. No se haya errores.
+%2e) Tiene éxito porque tienen dos hechos "cursan" donde la materia es la misma: ci2613.
+     Si tienen E1 == E2, da false en ambos casos.
